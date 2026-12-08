@@ -76,8 +76,8 @@ importers:
         specifier: 7.0.0
         version: 7.0.0(supports-color@8.1.1)
       ember-qunit:
-        specifier: 9.2.1
-        version: 9.2.1(@ember/test-helpers@3.3.1(@babel/core@7.29.17(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(qunit@3.0.0)
+        specifier: 9.2.2
+        version: 9.2.2(@ember/test-helpers@3.3.1(@babel/core@7.29.17(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(qunit@3.0.0)
       ember-resolver:
         specifier: 10.1.1
         version: 10.1.1(@ember/string@3.1.1(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)
@@ -94,8 +94,8 @@ importers:
         specifier: 10.16.0
         version: 10.16.0(supports-color@8.1.1)
       eslint-config-prettier:
-        specifier: 10.1.9
-        version: 10.1.9(eslint@10.16.0(supports-color@8.1.1))
+        specifier: 10.2.0
+        version: 10.2.0(eslint@10.16.0(supports-color@8.1.1))
       eslint-plugin-ember:
         specifier: 13.11.11
         version: 13.11.11(@babel/eslint-parser@8.1.5(@babel/core@7.29.17(supports-color@8.1.1))(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(typescript@6.0.3)
@@ -104,7 +104,7 @@ importers:
         version: 18.6.0(eslint@10.16.0(supports-color@8.1.1))(typescript@6.0.3)
       eslint-plugin-prettier:
         specifier: 5.5.7
-        version: 5.5.7(@types/eslint@8.56.12)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.2)
+        version: 5.5.7(@types/eslint@8.56.12)(eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.2)
       eslint-plugin-qunit:
         specifier: 8.2.6
         version: 8.2.6(eslint@10.16.0(supports-color@8.1.1))
@@ -3031,8 +3031,8 @@ packages:
     resolution: {integrity: sha512-oq6+HYbeVD/BnxIO5AkP4gWlsatdgW2HFO10F8+XQiJZrwa7cC7Wm54JNGqQkavkDQTgNSiy1Fe2NILJ14MmAg==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  ember-qunit@9.2.1:
-    resolution: {integrity: sha512-aZfX6A6092b1bTL6g+dj4gQT0a75YPli3/HBcTaS7AcGCqj/j2CU3FfPIz/ZZkeAe8oVGedttR1FB3Bs6LTEGw==}
+  ember-qunit@9.2.2:
+    resolution: {integrity: sha512-n9ETl9tVBumsU5E5f30mtJ6w/lw/Ut/dlsIvml/4gu8qq4UXbbISHm3zGRLjmpxAVhWWu2ynGQlELH9X/2lHkQ==}
     peerDependencies:
       '@ember/test-helpers': '>=3.0.3'
       qunit: ^2.13.0 || ^3.0.0
@@ -3206,8 +3206,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-prettier@10.1.9:
-    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -10931,7 +10931,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-qunit@9.2.1(@ember/test-helpers@3.3.1(@babel/core@7.29.17(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(qunit@3.0.0):
+  ember-qunit@9.2.2(@ember/test-helpers@3.3.1(@babel/core@7.29.17(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(qunit@3.0.0):
     dependencies:
       '@ember/test-helpers': 3.3.1(@babel/core@7.29.17(supports-color@8.1.1))(ember-source@5.12.0(@glimmer/component@1.1.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(rsvp@4.8.5)(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3)))(supports-color@8.1.1)(webpack@5.113.0(postcss@8.5.34)(uglify-js@3.19.3))
       '@embroider/addon-shim': 1.11.0
@@ -11232,7 +11232,7 @@ snapshots:
       eslint: 10.16.0(supports-color@8.1.1)
       semver: 7.8.6
 
-  eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@8.1.1)):
+  eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@8.1.1)):
     dependencies:
       eslint: 10.16.0(supports-color@8.1.1)
 
@@ -11282,7 +11282,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  eslint-plugin-prettier@5.5.7(@types/eslint@8.56.12)(eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.2):
+  eslint-plugin-prettier@5.5.7(@types/eslint@8.56.12)(eslint-config-prettier@10.2.0(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.2):
     dependencies:
       eslint: 10.16.0(supports-color@8.1.1)
       prettier: 3.10.2
@@ -11290,7 +11290,7 @@ snapshots:
       synckit: 0.12.3
     optionalDependencies:
       '@types/eslint': 8.56.12
-      eslint-config-prettier: 10.1.9(eslint@10.16.0(supports-color@8.1.1))
+      eslint-config-prettier: 10.2.0(eslint@10.16.0(supports-color@8.1.1))
 
   eslint-plugin-qunit@8.2.6(eslint@10.16.0(supports-color@8.1.1)):
     dependencies:
